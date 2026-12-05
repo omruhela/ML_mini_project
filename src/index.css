@@ -1,0 +1,334 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ============================================================================
+   App Themes (Light default, Dark, Emerald)
+   ============================================================================ */
+.app-theme[data-theme="dark"] {
+  background-color: #070b14;
+  color: #f1f5f9;
+  color-scheme: dark;
+}
+
+.app-theme[data-theme="dark"] .app-header {
+  background-color: #050811;
+  border-color: #1e293b;
+}
+
+.app-theme[data-theme="dark"] .bg-white {
+  background-color: #0f172a;
+}
+
+.app-theme[data-theme="dark"] .bg-slate-50 {
+  background-color: #162033;
+}
+
+.app-theme[data-theme="dark"] .bg-slate-100 {
+  background-color: #1e293b;
+}
+
+.app-theme[data-theme="dark"] .hover\:bg-slate-50:hover {
+  background-color: #1a263b;
+}
+
+.app-theme[data-theme="dark"] .hover\:bg-slate-200:hover {
+  background-color: #293548;
+}
+
+.app-theme[data-theme="dark"] .border-slate-200 {
+  border-color: #1e293b;
+}
+
+.app-theme[data-theme="dark"] .border-slate-100 {
+  border-color: #1b2537;
+}
+
+.app-theme[data-theme="dark"] .text-slate-950,
+.app-theme[data-theme="dark"] .text-slate-900 {
+  color: #f8fafc;
+}
+
+.app-theme[data-theme="dark"] .text-slate-800 {
+  color: #e2e8f0;
+}
+
+.app-theme[data-theme="dark"] .text-slate-700 {
+  color: #cbd5e1;
+}
+
+.app-theme[data-theme="dark"] .text-slate-600 {
+  color: #94a3b8;
+}
+
+.app-theme[data-theme="dark"] .text-slate-500 {
+  color: #94a3b8;
+}
+
+.app-theme[data-theme="dark"] .text-cyan-800,
+.app-theme[data-theme="dark"] .text-cyan-700 {
+  color: #22d3ee;
+}
+
+.app-theme[data-theme="dark"] .text-cyan-900 {
+  color: #67e8f9;
+}
+
+.app-theme[data-theme="dark"] .text-emerald-700 {
+  color: #34d399;
+}
+
+.app-theme[data-theme="dark"] .text-emerald-800 {
+  color: #6ee7b7;
+}
+
+.app-theme[data-theme="dark"] .text-amber-700 {
+  color: #fbbf24;
+}
+
+.app-theme[data-theme="dark"] .text-red-600,
+.app-theme[data-theme="dark"] .text-red-700 {
+  color: #f87171;
+}
+
+.app-theme[data-theme="dark"] .bg-cyan-50,
+.app-theme[data-theme="dark"] .bg-cyan-50\/50,
+.app-theme[data-theme="dark"] .bg-cyan-50\/70 {
+  background-color: rgba(8, 51, 68, 0.55);
+}
+
+.app-theme[data-theme="dark"] .border-cyan-200,
+.app-theme[data-theme="dark"] .border-cyan-400 {
+  border-color: rgba(34, 211, 238, 0.4);
+}
+
+.app-theme[data-theme="dark"] .bg-sky-50 {
+  background-color: rgba(12, 74, 110, 0.45);
+}
+
+.app-theme[data-theme="dark"] .border-sky-300 {
+  border-color: rgba(56, 189, 248, 0.4);
+}
+
+.app-theme[data-theme="dark"] .text-sky-950,
+.app-theme[data-theme="dark"] .text-sky-700 {
+  color: #bae6fd;
+}
+
+.app-theme[data-theme="dark"] .bg-emerald-50 {
+  background-color: rgba(6, 78, 59, 0.45);
+}
+
+.app-theme[data-theme="dark"] .border-emerald-200 {
+  border-color: rgba(16, 185, 129, 0.4);
+}
+
+.app-theme[data-theme="dark"] .bg-red-50 {
+  background-color: rgba(127, 29, 29, 0.42);
+}
+
+.app-theme[data-theme="dark"] .border-red-200 {
+  border-color: rgba(248, 113, 113, 0.4);
+}
+
+.app-theme[data-theme="dark"] .bg-\[\#0B1324\] {
+  background-color: #162238;
+}
+
+/* Emerald Athletic Theme */
+.app-theme[data-theme="emerald"] {
+  background-color: #05130f;
+  color: #ecfdf5;
+  color-scheme: dark;
+}
+
+.app-theme[data-theme="emerald"] .app-header {
+  background-color: #030d0a;
+  border-color: #13382d;
+}
+
+.app-theme[data-theme="emerald"] .bg-white {
+  background-color: #0a1f19;
+}
+
+.app-theme[data-theme="emerald"] .bg-slate-50 {
+  background-color: #0f2922;
+}
+
+.app-theme[data-theme="emerald"] .bg-slate-100 {
+  background-color: #14362c;
+}
+
+.app-theme[data-theme="emerald"] .hover\:bg-slate-50:hover {
+  background-color: #123128;
+}
+
+.app-theme[data-theme="emerald"] .hover\:bg-slate-200:hover {
+  background-color: #1b4639;
+}
+
+.app-theme[data-theme="emerald"] .border-slate-200 {
+  border-color: #173d32;
+}
+
+.app-theme[data-theme="emerald"] .border-slate-100 {
+  border-color: #123329;
+}
+
+.app-theme[data-theme="emerald"] .border-slate-800 {
+  border-color: #173d32;
+}
+
+.app-theme[data-theme="emerald"] .text-slate-950,
+.app-theme[data-theme="emerald"] .text-slate-900 {
+  color: #ecfdf5;
+}
+
+.app-theme[data-theme="emerald"] .text-slate-800 {
+  color: #d1fae5;
+}
+
+.app-theme[data-theme="emerald"] .text-slate-700 {
+  color: #a7f3d0;
+}
+
+.app-theme[data-theme="emerald"] .text-slate-600,
+.app-theme[data-theme="emerald"] .text-slate-500 {
+  color: #86efac;
+}
+
+.app-theme[data-theme="emerald"] .text-cyan-800,
+.app-theme[data-theme="emerald"] .text-cyan-700,
+.app-theme[data-theme="emerald"] .text-cyan-900 {
+  color: #34d399;
+}
+
+.app-theme[data-theme="emerald"] .text-cyan-300 {
+  color: #6ee7b7;
+}
+
+.app-theme[data-theme="emerald"] .border-cyan-400 {
+  border-color: #34d399;
+}
+
+.app-theme[data-theme="emerald"] .bg-cyan-400 {
+  background-color: #34d399;
+}
+
+.app-theme[data-theme="emerald"] .bg-cyan-600 {
+  background-color: #10b981;
+}
+
+.app-theme[data-theme="emerald"] .bg-cyan-50,
+.app-theme[data-theme="emerald"] .bg-cyan-50\/50,
+.app-theme[data-theme="emerald"] .bg-cyan-50\/70 {
+  background-color: rgba(6, 78, 59, 0.55);
+}
+
+.app-theme[data-theme="emerald"] .border-cyan-200 {
+  border-color: rgba(52, 211, 153, 0.45);
+}
+
+.app-theme[data-theme="emerald"] .text-emerald-700,
+.app-theme[data-theme="emerald"] .text-emerald-800 {
+  color: #34d399;
+}
+
+.app-theme[data-theme="emerald"] .text-amber-700 {
+  color: #fbbf24;
+}
+
+.app-theme[data-theme="emerald"] .text-red-600,
+.app-theme[data-theme="emerald"] .text-red-700 {
+  color: #f87171;
+}
+
+.app-theme[data-theme="emerald"] .bg-sky-50 {
+  background-color: rgba(6, 78, 59, 0.5);
+}
+
+.app-theme[data-theme="emerald"] .border-sky-300 {
+  border-color: rgba(52, 211, 153, 0.45);
+}
+
+.app-theme[data-theme="emerald"] .text-sky-950,
+.app-theme[data-theme="emerald"] .text-sky-700 {
+  color: #a7f3d0;
+}
+
+.app-theme[data-theme="emerald"] .bg-emerald-50 {
+  background-color: rgba(6, 95, 70, 0.45);
+}
+
+.app-theme[data-theme="emerald"] .border-emerald-200 {
+  border-color: rgba(52, 211, 153, 0.45);
+}
+
+.app-theme[data-theme="emerald"] .bg-red-50 {
+  background-color: rgba(127, 29, 29, 0.45);
+}
+
+.app-theme[data-theme="emerald"] .border-red-200 {
+  border-color: rgba(248, 113, 113, 0.4);
+}
+
+.app-theme[data-theme="emerald"] .bg-\[\#0B1324\] {
+  background-color: #0e2e24;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .report-page {
+    page-break-after: always;
+    break-after: page;
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    min-height: 260mm;
+  }
+
+  .report-page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+}
