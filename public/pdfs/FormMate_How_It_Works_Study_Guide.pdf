@@ -1,0 +1,687 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 7100
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.031 0.569 0.698 rg
+51.0236220472441033 802.2049606299212883 Td
+(FORMMATE STUDY & VIVA GUIDE) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.392 0.455 0.545 rg
+399.8963779527557563 802.2049606299212883 Td
+(How It Works - Easy Learning Notes) Tj
+ET
+0.89 0.91 0.94 RG
+51.0236220472441033 793.7010236220471597 m
+544.2563779527558836 793.7010236220471597 l
+S
+51.0236220472441033 42.5196850393700814 m
+544.2563779527558836 42.5196850393700814 l
+S
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0.392 0.455 0.545 rg
+51.0236220472441033 28.3464566929134207 Td
+(FormMate AI Fitness & Pose Corrector) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0.392 0.455 0.545 rg
+517.566377952755829 28.3464566929134207 Td
+(Page 1) Tj
+ET
+0.04 0.07 0.14 rg
+56.6929133858267775 773.8585039370078675 m
+538.5870866141731312 773.8585039370078675 l
+541.7181497628201896 773.8585039370078675 544.2563779527558836 771.3202757470721735 544.2563779527558836 768.1892125984251152 c
+544.2563779527558836 700.1577165354329964 l
+544.2563779527558836 697.0266533867860517 541.1253148041088252 694.4884251968503577 538.5870866141731312 694.4884251968503577 c
+56.6929133858267775 694.4884251968503577 l
+53.5618502371797618 694.4884251968503577 51.0236220472441033 697.6194883454973024 51.0236220472441033 700.1577165354329964 c
+51.0236220472441033 768.1892125984251152 l
+51.0236220472441033 771.3202757470721735 54.1546851958911191 773.8585039370078675 56.6929133858267775 773.8585039370078675 c
+h
+f
+BT
+/F2 16 Tf
+18.3999999999999986 TL
+1. g
+68.031496062992133 742.6774015748030706 Td
+(How FormMate Works - Complete Study & Viva Guide) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.404 0.91 0.976 rg
+68.031496062992133 717.1655905511811397 Td
+(Step-by-step explanation of Pose Detection, Joint Angle Math, Features & Viva Q&A) Tj
+ET
+BT
+/F2 13.5 Tf
+15.5249999999999986 TL
+0.043 0.075 0.141 rg
+51.0236220472441033 671.8112598425196893 Td
+(1. How the Pose Corrector Works \(4 Simple Steps\)) Tj
+ET
+BT
+/F1 10.2 Tf
+11.7299999999999986 TL
+0.118 0.161 0.231 rg
+51.0236220472441033 651.9687401574802834 Td
+(FormMate runs 100% locally in your browser using Google MediaPipe Pose. No custom neural network) Tj
+T* (training or cloud video upload is required. Every camera frame goes through four easy-to-explain engineering) Tj
+T* (steps:) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 599.5277952755905062 Td
+(- Step 1 - Webcam Frame Capture) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.2 0.255 0.333 rg
+62.3622047244094517 585.9214960629921052 Td
+(Your browser reads live RGB video frames from the webcam \(or generates synthetic practice poses in) Tj
+T* (Simulator Mode\) on your local CPU.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 550.2049606299212883 Td
+(- Step 2 - 33 Pose Landmarks Detection) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.2 0.255 0.333 rg
+62.3622047244094517 536.5986614173227736 Td
+(MediaPipe Pose Landmarker detects 33 human body keypoints \(nose, shoulders, elbows, wrists, hips, knees,) Tj
+T* (ankles\) with normalized \(x, y, z\) coordinates from 0.0 to 1.0 and a visibility score.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 500.8821259842519567 Td
+(- Step 3 - 2D Vector Angle Math) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.2 0.255 0.333 rg
+62.3622047244094517 487.2758267716535556 Td
+(Using basic trigonometry \(atan2\), we compute the interior angle \(0 deg to 180 deg\) at each joint - for example,) Tj
+T* (Shoulder -> Elbow -> Wrist for Bicep Curls, or Hip -> Knee -> Ankle for Squats.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 451.5592913385826819 Td
+(- Step 4 - Rule Engine & Rep State Machine) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.2 0.255 0.333 rg
+62.3622047244094517 437.952992125984224 Td
+(Simple if/else threshold checks compare live angles against safe ranges. A repetition only counts when you) Tj
+T* (reach the peak/bottom angle in Correct Form and return to the starting position.) Tj
+ET
+BT
+/F2 13.5 Tf
+15.5249999999999986 TL
+0.043 0.075 0.141 rg
+51.0236220472441033 402.2364566929133503 Td
+(2. The Core Joint Angle Formula \(Easy to Explain in Viva\)) Tj
+ET
+BT
+/F1 10.2 Tf
+11.7299999999999986 TL
+0.118 0.161 0.231 rg
+51.0236220472441033 382.3939370078739444 Td
+(Given three body landmarks A, B \(the joint vertex\), and C, we find the interior Angle ABC by subtracting the) Tj
+T* (direction angle of ray BA from ray BC using atan2:) Tj
+ET
+0.95 0.96 0.98 rg
+0.8 0.84 0.88 RG
+56.6929133858267775 344.1262204724408775 m
+538.5870866141731312 344.1262204724408775 l
+541.7181497628201896 344.1262204724408775 544.2563779527558836 341.5879922825051835 544.2563779527558836 338.456929133858182 c
+544.2563779527558836 253.4175590551180335 l
+544.2563779527558836 250.286495906471032 541.1253148041088252 247.7482677165353664 538.5870866141731312 247.7482677165353664 c
+56.6929133858267775 247.7482677165353664 l
+53.5618502371797618 247.7482677165353664 51.0236220472441033 250.8793308651823679 51.0236220472441033 253.4175590551180335 c
+51.0236220472441033 338.456929133858182 l
+51.0236220472441033 341.5879922825051835 54.1546851958911191 344.1262204724408775 56.6929133858267775 344.1262204724408775 c
+h
+B
+BT
+/F2 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+62.3622047244094517 325.7010236220471597 Td
+(calculateAngle\(A, B, C\) - Used in src/utils/angleMath.ts) Tj
+ET
+BT
+/F5 8.8 Tf
+10.1199999999999992 TL
+0.118 0.161 0.231 rg
+62.3622047244094517 307.2758267716534419 Td
+(radians = atan2\(C.y - B.y, C.x - B.x\) - atan2\(A.y - B.y, A.x - B.x\)) Tj
+ET
+BT
+/F5 8.8 Tf
+10.1199999999999992 TL
+0.118 0.161 0.231 rg
+62.3622047244094517 291.6852755905511003 Td
+(angle   = |radians * \(180 / PI\)|) Tj
+ET
+BT
+/F5 8.8 Tf
+10.1199999999999992 TL
+0.118 0.161 0.231 rg
+62.3622047244094517 276.0947244094487587 Td
+(if \(angle > 180\) angle = 360 - angle) Tj
+ET
+BT
+/F5 8.8 Tf
+10.1199999999999992 TL
+0.118 0.161 0.231 rg
+62.3622047244094517 260.5041732283464171 Td
+(Torso lean from vertical: atan2\(|shoulder.x - hip.x|, |shoulder.y - hip.y|\) * \(180 / PI\)) Tj
+ET
+BT
+/F1 10.2 Tf
+11.7299999999999986 TL
+0.118 0.161 0.231 rg
+51.0236220472441033 233.5750393700786844 Td
+(Example \(Bicep Curl\): A = Shoulder, B = Elbow, C = Wrist. When your arm hangs straight down, Angle ABC) Tj
+T* (is ~165 deg \(extended\). When you curl up fully, Angle ABC drops below 52 deg \(peak contraction\). If your) Tj
+T* (upper arm swings forward more than 28 deg from vertical, the app flags Wrong Posture and does not count) Tj
+T* (the rep.) Tj
+ET
+BT
+/F2 13.5 Tf
+15.5249999999999986 TL
+0.043 0.075 0.141 rg
+51.0236220472441033 166.9608661417322537 Td
+(3. Guided Mode vs. Auto-Correction Mode) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 147.1183464566928478 Td
+(- Guided Mode \(Manual Selection\)) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.2 0.255 0.333 rg
+62.3622047244094517 133.5120472440943331 Td
+(You choose an exercise from 25 options across Warmup, Upper Body, Lower Body, Core, and Glutes. Only that) Tj
+T* (exercise thresholds run, and reps count up toward your target.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 5816
+>>
+stream
+0.5670000000000001 w
+0.8 0.84 0.88 RG
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.031 0.569 0.698 rg
+51.0236220472441033 802.2049606299212883 Td
+(FORMMATE STUDY & VIVA GUIDE) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.392 0.455 0.545 rg
+399.8963779527557563 802.2049606299212883 Td
+(How It Works - Easy Learning Notes) Tj
+ET
+0.89 0.91 0.94 RG
+51.0236220472441033 793.7010236220471597 m
+544.2563779527558836 793.7010236220471597 l
+S
+51.0236220472441033 42.5196850393700814 m
+544.2563779527558836 42.5196850393700814 l
+S
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0.392 0.455 0.545 rg
+51.0236220472441033 28.3464566929134207 Td
+(FormMate AI Fitness & Pose Corrector) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0.392 0.455 0.545 rg
+517.566377952755829 28.3464566929134207 Td
+(Page 2) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 773.8585039370078675 Td
+(- Auto-Correction Mode \(Sliding-Window Classifier\)) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.2 0.255 0.333 rg
+62.3622047244094517 760.2522047244094665 Td
+(A 22-frame sliding window tracks body orientation \(standing vs. horizontal floor posture\) along with elbow,) Tj
+T* (knee, hip, and shoulder angle ranges. Using simple rule conditions, it automatically recognizes what exercise) Tj
+T* (you are performing and loads the matching posture rules.) Tj
+ET
+BT
+/F2 13.5 Tf
+15.5249999999999986 TL
+0.043 0.075 0.141 rg
+51.0236220472441033 710.9293700787401349 Td
+(4. Extra Features Built with Simple Conditions) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 691.086850393700729 Td
+(- Camera Position Guide) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.2 0.255 0.333 rg
+62.3622047244094517 677.480551181102328 Td
+(Checks whether head, shoulders, hips, and ankles are visible inside the 0.04-0.97 frame margins. Warns) Tj
+T* ("Move a little backwards" or "Keep your full body in the frame" if you stand too close or clipped.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 641.7640157480315111 Td
+(- Exercise Speed Monitor) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.2 0.255 0.333 rg
+62.3622047244094517 628.15771653543311 Td
+(Measures elapsed milliseconds from rep start to reset. Under 1.1s warns "Slow down your movement",) Tj
+T* (1.1s-4.5s shows "Good pace! Keep going", and above 4.5s prompts to keep a steady rhythm.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 592.4411811023621794 Td
+(- Range of Motion \(Low / Good / Full\) & Left/Right Balance) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.2 0.255 0.333 rg
+62.3622047244094517 578.8348818897637784 Td
+(Maps current joint extension to Low, Good, or Full ROM. Compares left vs. right elbow or knee angles and) Tj
+T* (notifies if the difference exceeds ~20 deg \(basic symmetry check, not medical advice\).) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 543.1183464566929615 Td
+(- Beginner Alternatives, Fitness Levels & Equipment Filter) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.2 0.255 0.333 rg
+62.3622047244094517 529.5120472440944468 Td
+(Simple lookup objects map tougher moves to easier options \(Push-Up -> Wall Push-Ups, Squat -> Chair) Tj
+T* (Squats, Plank -> Knee Plank, Lunge -> Supported Lunges\), scale targets by Beginner/Intermediate/Advanced,) Tj
+T* (and filter by No Equipment, Dumbbells, Resistance Bands, or Gym.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 480.1892125984252289 Td
+(- Static Exercise Timer, Hindi/English Feedback & Summary Report) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.2 0.255 0.333 rg
+62.3622047244094517 466.582913385826771 Td
+(Hold exercises \(Plank, Side Plank, Wall Sit\) tick the timer only when form is correct. Predefined lookup tables) Tj
+T* (switch text and Voice Coach between English and Hindi offline. Ending a workout calculates Form Accuracy %) Tj
+T* (= \(Correct / Total\) x 100 and lists top mistakes.) Tj
+ET
+BT
+/F2 13.5 Tf
+15.5249999999999986 TL
+0.043 0.075 0.141 rg
+51.0236220472441033 417.2600787401574962 Td
+(5. Viva Questions & Quick Answers) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 397.4175590551180903 Td
+(- Q1: Did you train an AI model from scratch?) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.2 0.255 0.333 rg
+62.3622047244094517 383.8112598425196325 Td
+(No. We use Google pre-trained MediaPipe Pose Landmarker to extract 33 skeletal keypoints locally in the) Tj
+T* (browser, and apply transparent vector trigonometry rules on top of those landmarks.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 348.0947244094487587 Td
+(- Q2: Why does the rep counter skip bad-form repetitions?) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.2 0.255 0.333 rg
+62.3622047244094517 334.4884251968503008 Td
+(Each rep passes through two states: "ready" and "peak_reached". If formStatus becomes "wrong" at any point) Tj
+T* (during the cycle, badFormInCurrentRep is marked true, so returning to reset increments Form Warnings) Tj
+T* (instead of Valid Reps.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 285.1655905511810261 Td
+(- Q3: Does the webcam video get uploaded to any server?) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.2 0.255 0.333 rg
+62.3622047244094517 271.5592913385825113 Td
+(No. MediaPipe runs via WebAssembly \(WASM\) directly inside the browser on CPU, so zero video frames) Tj
+T* (leave the user device.) Tj
+ET
+BT
+/F2 10 Tf
+11.5 TL
+0.059 0.09 0.165 rg
+51.0236220472441033 235.8427559055116944 Td
+(- Q4: How do you handle Hindi feedback without translation APIs?) Tj
+ET
+BT
+/F1 9.8 Tf
+11.2699999999999996 TL
+0.2 0.255 0.333 rg
+62.3622047244094517 222.2364566929132934 Td
+(We use a predefined dictionary \(src/data/hindiMessages.ts\) mapping instructions and cues to Hindi strings,) Tj
+T* (plus Web Speech API with hi-IN / en-US language tags.) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R ]
+/Count 2
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+/F6 12 0 R
+/F7 13 0 R
+/F8 14 0 R
+/F9 15 0 R
+/F10 16 0 R
+/F11 17 0 R
+/F12 18 0 R
+/F13 19 0 R
+/F14 20 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+21 0 obj
+<<
+/Producer (jsPDF 4.2.1)
+/CreationDate (D:20261202135728-00'00')
+>>
+endobj
+22 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000013309 00000 n 
+0000015134 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000007304 00000 n 
+0000007441 00000 n 
+0000013372 00000 n 
+0000013497 00000 n 
+0000013627 00000 n 
+0000013760 00000 n 
+0000013898 00000 n 
+0000014022 00000 n 
+0000014151 00000 n 
+0000014283 00000 n 
+0000014419 00000 n 
+0000014547 00000 n 
+0000014674 00000 n 
+0000014803 00000 n 
+0000014936 00000 n 
+0000015038 00000 n 
+0000015384 00000 n 
+0000015470 00000 n 
+trailer
+<<
+/Size 23
+/Root 22 0 R
+/Info 21 0 R
+/ID [ <949610449F0A34B3C1CC979F06FDCDFE> <949610449F0A34B3C1CC979F06FDCDFE> ]
+>>
+startxref
+15574
+%%EOF

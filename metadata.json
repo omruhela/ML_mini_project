@@ -1,0 +1,6 @@
+{
+  "name": "FormMate — AI Fitness & Pose Corrector",
+  "description": "Real-time exercise form guidance, posture correction, auto-detection, and rep counting using MediaPipe Pose, built as a student engineering project.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
